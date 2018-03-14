@@ -29,7 +29,7 @@ You've successfully specified an upstream repository for your fork. If, at any p
 Before syncing your fork with the upstream, __make sure you've completed the previous steps in this section__. When you're ready, go to the Terminal and:
 
 1. Make sure you're in the directory of your local project.
-    - To check your _present working directory_ by entering `pwd`.
+    - Check your _present working directory_ by entering `pwd`.
 1. Type `git checkout master`. If you aren't in it already, this command will switch you to the `master` branch of your local clone.
     - To check which branch you're currently on, type `git branch`.
 1. Type `git fetch upstream`
